@@ -227,6 +227,21 @@
             overflow: hidden;
         }
 
+        .member-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 3px solid rgba(255, 208, 0, 0.3);
+            transition: all 0.4s ease;
+        }
+
+        .card:hover .member-photo {
+            border-color: rgba(255, 208, 0, 0.6);
+            transform: scale(1.05);
+        }
+
         .card::before {
             content: '';
             position: absolute;
@@ -263,6 +278,16 @@
             text-transform: uppercase;
             letter-spacing: 1.2px;
             color: #ffd000;
+            margin-bottom: 12px;
+        }
+
+        .member-bio {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #bbb;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 208, 0, 0.15);
         }
 
         .about-section {
@@ -417,40 +442,61 @@
             <h2 class="section-title">Our Leadership</h2>
             <div class="leaders">
                 <div class="card leader">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=1lfDNrBF9rFzTwC0Lus02YqD9i_FQqll6&sz=w400" alt="Hidha Nazarin">
                     <div class="name">HIDHA NAZARIN</div>
                     <div class="role">Captain</div>
+                    <div class="member-bio">Energetic and dynamic Oppana performer who leads with passion and enthusiasm. Her vibrant energy inspires the team to reach new heights.</div>
                 </div>
                 <div class="card leader">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=1o_Syic21nieY8XxDt__b91XDV5b8U8RR&sz=w400" alt="Devika Madhavankutty">
                     <div class="name">DEVIKA MADHAVANKUTTY</div>
                     <div class="role">Vice Captain</div>
+                    <div class="member-bio">State Kalolsavam winner with exceptional talent and dedication. Her active participation and winning spirit drive the team forward.</div>
                 </div>
             </div>
 
             <h2 class="section-title">Our Team</h2>
             <div class="members-grid">
                 <div class="card">
-                    <div class="name">HARIKRISHNAN MA </div>
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=1y7w2MEEyQsWbKrfBgkxq-H16I3yiDlIX&sz=w400" alt="Harikrishnan MA">
+                    <div class="name">HARIKRISHNAN MA</div>
                     <div class="role">Team Member</div>
+                    <div class="member-bio">Enthusiastic football player who brings team spirit and athletic energy to everything he does.</div>
                 </div>
+
                 <div class="card">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=1nk9cLghEEHwgNL7ffzS_HIZAjp9y-eyh&sz=w400" alt="Mayukh Ramesh">
                     <div class="name">MAYUKH RAMESH</div>
                     <div class="role">Team Member</div>
+                    <div class="member-bio">College Arts Poorakkali winner, showcasing exceptional talent in traditional performing arts with grace and precision.</div>
                 </div>
+
                 <div class="card">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=14g8y6GTzp_sbaUfIq48OatJ884IyO-Yw&sz=w400" alt="Dheeraj P J">
                     <div class="name">DHEERAJ P J</div>
                     <div class="role">Team Member</div>
+                    <div class="member-bio">Diploma holder in Computer Science with strong technical skills and problem-solving abilities.</div>
                 </div>
+
                 <div class="card">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=1zV_yhkvPrMxQUXmit0JKT6bba8klIxA6&sz=w400" alt="Mahi P S">
                     <div class="name">MAHI P S</div>
                     <div class="role">Team Member</div>
+                    <div class="member-bio">Skilled cricket player who combines athletic prowess with teamwork and dedication on and off the field.</div>
                 </div>
+
                 <div class="card">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=13L98VF_p6MC6HvypG-0MS86ylFtY0PN4&sz=w400" alt="Gayathri K">
                     <div class="name">GAYATHRI K</div>
                     <div class="role">Team Member</div>
+                    <div class="member-bio">Talented artist excelling in drawing, writing, and creative expression. Her artistic vision adds color to our team.</div>
                 </div>
+
                 <div class="card">
+                    <img class="member-photo" src="https://drive.google.com/thumbnail?id=1q6TD64SCv45W4UpMJvuEqbYPipjmUtCp&sz=w400" alt="Bhadra M U">
                     <div class="name">BHADRA M U</div>
                     <div class="role">Team Member</div>
+                    <div class="member-bio">Rajyapuraskar winner with outstanding achievements and commitment to excellence in all endeavors.</div>
                 </div>
             </div>
         </section>
@@ -476,7 +522,7 @@
         </section>
 
         <div class="footer">
-            © 2023 ECHO BEYOND. All rights reserved.
+            © 2025 ECHO BEYOND. All rights reserved.
         </div>
     </div>
 </body>
