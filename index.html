@@ -290,6 +290,89 @@
             border-top: 1px solid rgba(255, 208, 0, 0.15);
         }
 
+        /* Group Photos Section */
+        .gallery-section {
+            margin-top: 60px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 208, 0, 0.2);
+            transition: all 0.4s ease;
+            animation: slideUp 0.6s ease-out;
+            height: 250px;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(15px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 208, 0, 0.4);
+            box-shadow: 0 12px 25px rgba(255, 208, 0, 0.15);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            padding: 20px 15px 15px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-caption {
+            font-size: 1rem;
+            color: #fff;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        .gallery-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            height: 100%;
+            color: rgba(255, 208, 0, 0.7);
+        }
+
+        .gallery-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .gallery-placeholder p {
+            font-size: 1rem;
+            text-align: center;
+            padding: 0 20px;
+        }
+
         .about-section {
             margin-top: 60px;
         }
@@ -416,6 +499,9 @@
             h1 { font-size: 3rem; }
             .slogan { font-size: 1.2rem; }
             .section-title { font-size: 2rem; }
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -498,6 +584,33 @@
                     <div class="role">Team Member</div>
                     <div class="member-bio">Rajyapuraskar winner with outstanding achievements and commitment to excellence in all endeavors.</div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Group Photos Section -->
+        <section class="gallery-section">
+            <h2 class="section-title">Our Moments</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://drive.google.com/thumbnail?id=18HXoqP12zOHbcXrEORL56UBq4LdsnCTs&sz=w800" alt="Team Building Event">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">With Trainers</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://drive.google.com/thumbnail?id=1tAli0y9qPDObgdf5hG3SpkiKw_qX3HwV&sz=w800" alt="Celebration">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">With Peers</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://drive.google.com/thumbnail?id=1-AG9IYnVVs3WjHaEsDKxTAZ8RR0A0fWE&sz=w800" alt="Annual Gathering">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Our Team</p>
+                    </div>
+                </div>
+                
+                
             </div>
         </section>
 
